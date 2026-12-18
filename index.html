@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JP Kaeden: fantasy and speculative fiction</title>
+<meta name="description" content="Books by JP Kaeden: Not theirs, the Ethaze Saga and Tarinja: Invasion. Get the opening chapters of Ethaze free.">
+<meta property="og:title" content="JP Kaeden: fantasy and speculative fiction">
+<meta property="og:description" content="Not theirs, the Ethaze Saga, Tarinja: Invasion, and a free read for new readers.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23181B2C'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23C99A45' stroke-width='2.5'/%3E%3Ccircle cx='20' cy='13' r='8' fill='%23181B2C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+
+<!--
+  ====================================================================
+  EDIT HERE — everything you need to change is in the SITE block below
+  (inside the <script> near the bottom of this file). Search for "SITE =".
+  ====================================================================
+-->
+
+<style>
+  :root {
+    --night: #181B2C;
+    --dusk: #23273F;
+    --page: #E8E2D2;
+    --muted: #A7A59C;
+    --ochre: #C99A45;
+    --ochre-soft: #E0BC77;
+    --lichen: #8EA596;
+    --measure: 36rem;
+    --display: "IM Fell English", "Iowan Old Style", Georgia, serif;
+    --body: "Alegreya Sans", "Gill Sans", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--night);
+    color: var(--page);
+    font: 400 1.125rem/1.6 var(--body);
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: var(--ochre-soft); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+  a:hover { color: var(--page); }
+  :focus-visible { outline: 2px solid var(--ochre); outline-offset: 3px; border-radius: 2px; }
+
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* Header */
+  .site-head { padding: 1.25rem 0; }
+  .site-head .wrap { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+  .site-head .mark { font-family: var(--display); font-size: 1.35rem; color: var(--page); text-decoration: none; }
+  .site-head nav { display: flex; gap: 1.25rem; font-size: 1rem; }
+  .site-head nav a { color: var(--muted); text-decoration: none; }
+  .site-head nav a:hover { color: var(--page); }
+
+  /* Hero */
+  .hero { position: relative; overflow: hidden; padding: 4rem 0 5rem; }
+  .eclipse {
+    position: absolute; right: -8rem; top: -3rem;
+    width: min(38rem, 110vw); height: auto; pointer-events: none;
+  }
+  .eclipse .ring { stroke-dasharray: 1700; stroke-dashoffset: 0; }
+  @media (prefers-reduced-motion: no-preference) {
+    .eclipse .ring { animation: draw 2.4s cubic-bezier(.6,.1,.2,1) both; }
+    .eclipse .shadow { animation: drift 2.4s cubic-bezier(.6,.1,.2,1) both; }
+    @keyframes draw { from { stroke-dashoffset: 1700; } }
+    @keyframes drift { from { transform: translate(-60px, 40px); } }
+  }
+  .hero .wrap { position: relative; }
+  .hero h1 {
+    font-family: var(--display); font-weight: 400;
+    font-size: clamp(3.75rem, 14vw, 9.5rem);
+    line-height: 0.88; letter-spacing: -0.015em;
+    margin: 0 0 1.5rem;
+  }
+  .hero .lede { font-size: 1.3rem; max-width: 30rem; margin: 0 0 2.75rem; color: var(--page); }
+
+  /* Signup */
+  .signup {
+    max-width: 30rem;
+    background: var(--dusk);
+    border-left: 3px solid var(--ochre);
+    padding: 1.5rem 1.5rem 1.35rem;
+  }
+  .signup h2 { font-family: var(--display); font-weight: 400; font-size: 1.6rem; line-height: 1.2; margin: 0 0 0.4rem; }
+  .signup p { margin: 0 0 1.1rem; color: var(--muted); font-size: 1rem; }
+  .signup label { display: block; font-size: 0.95rem; margin-bottom: 0.35rem; }
+  .signup .row { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .signup input[type=email] {
+    flex: 1 1 13rem; min-width: 0;
+    font: inherit; font-size: 1rem;
+    padding: 0.7rem 0.8rem;
+    background: var(--night); color: var(--page);
+    border: 1px solid #454a66; border-radius: 3px;
+  }
+  .signup input[type=email]::placeholder { color: #6f7189; }
+  .btn {
+    font: 500 1rem var(--body);
+    padding: 0.7rem 1.1rem;
+    background: var(--ochre); color: var(--night);
+    border: 0; border-radius: 3px; cursor: pointer;
+    text-decoration: none; display: inline-block;
+  }
+  .btn:hover { background: var(--ochre-soft); color: var(--night); }
+  .signup .note { margin: 0.7rem 0 0; font-size: 0.875rem; color: var(--muted); min-height: 1.3em; }
+  .signup .note.err { color: #E6A08C; }
+
+  /* Sections */
+  section.block { padding: 4.5rem 0; }
+  section.block + section.block { border-top: 1px solid #2c3050; }
+  .block h2.section-title {
+    font-family: var(--display); font-weight: 400;
+    font-size: clamp(2.2rem, 6vw, 3.2rem); line-height: 1.05;
+    margin: 0 0 0.6rem;
+  }
+  .block .intro { max-width: var(--measure); color: var(--muted); margin: 0 0 3rem; }
+
+  /* Books */
+  .series + .series { margin-top: 4rem; }
+  .series h3 { font-family: var(--display); font-weight: 400; font-style: italic; font-size: 1.75rem; margin: 0 0 0.3rem; color: var(--ochre-soft); }
+  .series .series-pitch { margin: 0 0 2rem; max-width: var(--measure); color: var(--muted); }
+  .book {
+    display: grid; grid-template-columns: 10rem 1fr; gap: 2rem;
+    align-items: start; padding: 1.75rem 0;
+  }
+  .book + .book { border-top: 1px solid #2c3050; }
+  .cover {
+    aspect-ratio: 2 / 3; width: 100%;
+    border-radius: 2px;
+    box-shadow: 0 1.2rem 2rem -1rem #05060c, 0 0 0 1px #ffffff10;
+    overflow: hidden;
+  }
+  .cover img { width: 100%; height: 100%; object-fit: cover; }
+  .cover.typeset {
+    display: flex; flex-direction: column; justify-content: space-between;
+    padding: 1rem 0.85rem;
+    color: var(--page);
+  }
+  .cover.typeset .ct { font-family: var(--display); font-size: 1.15rem; line-height: 1.1; }
+  .cover.typeset .ca { font-size: 0.75rem; letter-spacing: 0.04em; opacity: 0.85; }
+  .book .num { font-size: 0.95rem; color: var(--lichen); margin: 0 0 0.25rem; }
+  .book h4 { font-family: var(--display); font-weight: 400; font-size: 1.85rem; line-height: 1.1; margin: 0 0 0.75rem; }
+  .book .hook { font-family: var(--display); font-style: italic; font-size: 1.25rem; line-height: 1.35; color: var(--ochre-soft); max-width: var(--measure); margin: 0 0 0.9rem; }
+  .book .blurb { max-width: var(--measure); margin: 0 0 0.9rem; }
+  .book .blurb:last-of-type { margin-bottom: 1.3rem; }
+  .book .blurb.todo { color: var(--muted); font-style: italic; }
+  .book .buy { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; align-items: center; font-size: 1rem; }
+  .book .buy .btn { padding: 0.55rem 0.95rem; }
+  .book .buy .ku { color: var(--lichen); font-size: 0.95rem; }
+
+  /* About */
+  .about { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+  .about p { max-width: var(--measure); margin: 0 0 1rem; }
+
+  /* Footer */
+  footer { padding: 3rem 0 4rem; border-top: 1px solid #2c3050; color: var(--muted); font-size: 0.95rem; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+
+  @media (max-width: 34rem) {
+    .hero { padding: 2.5rem 0 3.5rem; }
+    .eclipse { right: -15rem; top: -8rem; opacity: 0.45; }
+    .book { grid-template-columns: 1fr; gap: 1.25rem; }
+    .book .cover { width: 9.5rem; }
+    .book h4 { font-size: 1.5rem; }
+    .cover.typeset .ct { font-size: 0.95rem; }
+    section.block { padding: 3.5rem 0; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="mark" href="#top" id="mark">JP Kaeden</a>
+    <nav aria-label="Main">
+      <a href="#books">Books</a>
+      <a href="#free">Free read</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <svg class="eclipse" viewBox="0 0 600 600" aria-hidden="true">
+      <circle class="ring" cx="300" cy="300" r="250" fill="none" stroke="#C99A45" stroke-width="2" transform="rotate(-90 300 300)"/>
+      <circle class="shadow" cx="370" cy="250" r="235" fill="#181B2C"/>
+    </svg>
+    <div class="wrap">
+      <h1 id="author-name">JP Kaeden</h1>
+      <p class="lede" id="tagline"></p>
+
+      <form class="signup" id="free" method="post" novalidate>
+        <h2 id="magnet-title"></h2>
+        <p id="magnet-desc"></p>
+        <label for="email">Email address</label>
+        <div class="row">
+          <input type="email" id="email" name="email_address" autocomplete="email" placeholder="you@example.com" required>
+          <button class="btn" type="submit" id="magnet-button"></button>
+        </div>
+        <p class="note" id="signup-note" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="block" id="books" aria-labelledby="books-title">
+    <div class="wrap">
+      <h2 class="section-title" id="books-title">Books</h2>
+      <p class="intro" id="books-intro"></p>
+      <div id="book-list"></div>
+      <noscript><p>Turn on JavaScript to see the book list.</p></noscript>
+    </div>
+  </section>
+
+  <section class="block" id="about" aria-labelledby="about-title">
+    <div class="wrap about">
+      <div>
+        <h2 class="section-title" id="about-title">About</h2>
+        <div id="bio"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span id="copyright"></span>
+    <span id="contact"></span>
+  </div>
+</footer>
+
+<script>
+/* =====================================================================
+   SITE = everything you edit lives here.
+   - Leave a field as "" to hide it (e.g. a store you're not on yet).
+   - cover: path to an image in this folder, e.g. "covers/shadow-court.jpg".
+     Leave it "" and a typeset placeholder cover is drawn instead.
+   - kitFormId: the number from your Kit form (see setup notes).
+   ===================================================================== */
+const SITE = {
+  author: "JP Kaeden",
+  tagline: "Dark fantasy, Celtic myth and Australian speculative fiction.",
+  booksIntro: "New this month: Not theirs, book one of The Syphon’s Catalyst. Or start the Ethaze Saga from the beginning before book three arrives in mid-2027.",
+
+  // Free read for new subscribers
+  kitFormId: "10350351",
+  magnetTitle: "Read the opening of Ethaze free",
+  magnetDesc: "Get the opening chapters of Ethaze and the Shadow Court by email, and be first to know when book three, Ethaze and the Threshold, is out in mid-2027.",
+  magnetButton: "Send me the chapters",
+  kindlePlus: true,   // books are in KDP Select: shows "Free to read with Kindle+"
+
+  series: [
+    {
+      name: "The Syphon’s Catalyst",
+      pitch: "Dark YA fantasy of grief, loyalty, and a girl and a demon at the end of the world.",
+      books: [
+        {
+          title: "Not theirs",
+          number: "Book one, new December 2026",
+          hook: "Check every plate. If there’s no plate, check the VIN. Never stop looking.",
+          blurb: [
+            "Since the demons came, fourteen-year-old Clarise has lived by her rules. Every car on every broken road gets checked for her parents’ blue Corolla. The answer is always the same. Not theirs.",
+            "She isn’t searching alone. Gren is one of the smallest demons in existence: six spiked legs, too many eyes, and a deep love of a good tunnel. He’s also her best friend.",
+            "Then a demon tells her where the taken souls go. Through the gate. Far to the north. It’s the first real lead she’s had in months. And the power waking inside Clarise has a price: every time she uses it, it takes another piece of the people she’s looking for."
+          ],
+          cover: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1797222758i/269293590.jpg",
+          coverColour: "#4A3A2A",
+          amazon: "https://www.amazon.com.au/dp/B0HTKD6NHH",
+          goodreads: "https://www.goodreads.com/book/show/269293590-not-theirs",
+          apple: "", kobo: "", google: ""
+        }
+      ]
+    },
+    {
+      name: "The Ethaze Saga",
+      pitch: "A Celtic-inspired fantasy of iron and enchantment.",
+      books: [
+        {
+          title: "Ethaze and the Shadow Court",
+          number: "Book one",
+          hook: "Her mother was traded to the Fae. Ethaze is going to get her back.",
+          blurb: [
+            "For sixteen years, Ethaze believed her mother had simply vanished. Then her father comes home from a fifteen-year search with the truth: her mother was traded to the Faery folk, and the bargain was made by Ethaze’s own family.",
+            "With a silver necklace and no idea what she’s walking into, Ethaze leaves her village for a world the old stories only half remember, where the Blacksmith Order of Gafannon forges iron to hold the Fae at bay. And deep in the Void, the Shadow Court waits for someone to set them free."
+          ],
+          cover: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1593687706i/54358718.jpg",
+          coverColour: "#3B2F57",
+          amazon: "https://www.amazon.com.au/dp/B08C5FMRBJ",
+          goodreads: "https://www.goodreads.com/book/show/54358718-ethaze-the-shadow-court",
+          apple: "", kobo: "", google: ""
+        },
+        {
+          title: "Ethaze and the Order",
+          number: "Book two",
+          hook: "Branded an enemy of the Order. Hunted by its Dross. And winter will not end.",
+          blurb: [
+            "Ethaze has learned she is not entirely human, and the Blacksmith Order of Gafannon has decided she is a threat. Still searching for her mother, she is drawn into a struggle between Cailleach, the crone of winter, and Brigid, the goddess of spring, who has vanished.",
+            "Far away, Guy, the stable boy who once travelled at her side, is training as an initiate of the Order. The deeper he goes, the closer he comes to a choice between the Order that is making him and the friend it wants destroyed."
+          ],
+          cover: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1626002886i/58532244.jpg",
+          coverColour: "#2D4A4F",
+          amazon: "https://www.amazon.com.au/dp/B099424ZLT",
+          goodreads: "https://www.goodreads.com/book/show/58532244-ethaze-and-the-order",
+          apple: "", kobo: "", google: ""
+        },
+        {
+          title: "Ethaze and the Threshold",
+          number: "Book three, coming mid-2027",
+          comingSoon: true,   // set to false and add store links on release day
+          hook: "",
+          blurb: [
+            "The third book in the Ethaze Saga. Join the reading list to hear the moment it’s out."
+          ],
+          cover: "ethaze-and-the-threshold.jpg",
+          coverColour: "#1B2140",
+          amazon: "", goodreads: "", apple: "", kobo: "", google: ""
+        }
+      ]
+    },
+    {
+      name: "Standalone",
+      pitch: "",
+      books: [
+        {
+          title: "Tarinja: Invasion",
+          number: "",
+          hook: "Eight feet tall. One eye. The cities fell in days.",
+          blurb: [
+            "In Australia’s dying red centre, the last survivors hide beneath the red dirt in an ancient fortress of stone and culture.",
+            "Tarinja is no hero. He’s an outsider in his own tribe, armed with a century-old rifle. But one lucky shot drops an Invader, and now the tribe needs more from him than luck. To survive the end of the world, they may have to leave it."
+          ],
+          cover: "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1634792040i/59423762.jpg",
+          coverColour: "#6B3B22",
+          amazon: "https://www.amazon.com.au/dp/B09JYNH1N1",
+          goodreads: "https://www.goodreads.com/book/show/59423762-tarinja",
+          apple: "", kobo: "", google: ""
+        }
+      ]
+    }
+  ],
+
+  bio: [
+    "JP Kaeden writes dark fantasy and speculative fiction from Melbourne, Australia.",
+    "He is currently finishing Ethaze and the Threshold, the third book in the Ethaze Saga, due in mid-2027."
+  ],
+  amazonAuthor: "https://www.amazon.com/author/jpkaeden",
+  contactEmail: ""   // e.g. "hello@jpkaeden.com" — leave "" to hide
+};
+
+/* ===================== no need to edit below ===================== */
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  };
+
+  $("author-name").textContent = SITE.author;
+  $("mark").textContent = SITE.author;
+  $("tagline").textContent = SITE.tagline;
+  $("books-intro").textContent = SITE.booksIntro;
+  $("magnet-title").textContent = SITE.magnetTitle;
+  $("magnet-desc").textContent = SITE.magnetDesc;
+  $("magnet-button").textContent = SITE.magnetButton;
+
+  // Store links. Without a direct link, Amazon falls back to an author+title search.
+  function amazonSearch(title) {
+    return "https://www.amazon.com.au/s?k=" + encodeURIComponent(SITE.author + " " + title.replace(/[\[\]]/g, ""));
+  }
+
+  const list = $("book-list");
+  SITE.series.forEach((s) => {
+    const wrap = el("div", "series");
+    wrap.appendChild(el("h3", null, s.name));
+    if (s.pitch) wrap.appendChild(el("p", "series-pitch", s.pitch));
+
+    s.books.forEach((b) => {
+      const art = el("article", "book");
+
+      // Draws a typeset cover; also used if the cover image fails to load.
+      const typeset = () => {
+        const c = el("div", "cover typeset");
+        c.style.background = "linear-gradient(160deg, " + (b.coverColour || "#2C3050") + ", #12141f)";
+        c.setAttribute("aria-hidden", "true");
+        c.appendChild(el("span", "ct", b.title));
+        c.appendChild(el("span", "ca", SITE.author));
+        return c;
+      };
+      let cover;
+      if (b.cover) {
+        cover = el("div", "cover");
+        const img = el("img");
+        img.alt = "Cover of " + b.title;
+        img.loading = "lazy";
+        img.addEventListener("error", () => cover.replaceWith(typeset()));
+        img.src = b.cover;
+        cover.appendChild(img);
+      } else {
+        cover = typeset();
+      }
+      art.appendChild(cover);
+
+      const body = el("div");
+      if (b.number) body.appendChild(el("p", "num", b.number));
+      body.appendChild(el("h4", null, b.title));
+      if (b.hook) body.appendChild(el("p", "hook", b.hook));
+      const paras = Array.isArray(b.blurb) ? b.blurb : (b.blurb ? [b.blurb] : []);
+      if (paras.length) {
+        paras.forEach((p) => body.appendChild(el("p", "blurb", p)));
+      } else {
+        body.appendChild(el("p", "blurb todo", "[Back-cover blurb goes here.]"));
+      }
+
+      const buy = el("div", "buy");
+      if (b.comingSoon) {
+        const notify = el("a", "btn", "Tell me when it’s out");
+        notify.href = "#free";
+        buy.appendChild(notify);
+      } else {
+        const main = el("a", "btn", "Buy on Amazon");
+        main.href = b.amazon || amazonSearch(b.title);
+        main.rel = "noopener";
+        buy.appendChild(main);
+        if (SITE.kindlePlus) buy.appendChild(el("span", "ku", "Free to read with Kindle+"));
+      }
+      [["apple", "Apple Books"], ["kobo", "Kobo"], ["google", "Google Play"], ["goodreads", "Goodreads"]].forEach(([k, label]) => {
+        if (b[k]) {
+          const a = el("a", null, label);
+          a.href = b[k];
+          a.rel = "noopener";
+          buy.appendChild(a);
+        }
+      });
+      body.appendChild(buy);
+      art.appendChild(body);
+      wrap.appendChild(art);
+    });
+    list.appendChild(wrap);
+  });
+
+  const bio = $("bio");
+  SITE.bio.forEach((p) => bio.appendChild(el("p", null, p)));
+  if (SITE.amazonAuthor) {
+    const fp = el("p");
+    const fa = el("a", null, "Follow JP Kaeden on Amazon");
+    fa.href = SITE.amazonAuthor;
+    fa.rel = "noopener";
+    fp.appendChild(fa);
+    fp.appendChild(document.createTextNode(" and Amazon will tell you when a new book is out."));
+    bio.appendChild(fp);
+  }
+
+  $("copyright").textContent = "© " + new Date().getFullYear() + " " + SITE.author;
+  if (SITE.contactEmail) {
+    const a = el("a", null, SITE.contactEmail);
+    a.href = "mailto:" + SITE.contactEmail;
+    $("contact").appendChild(a);
+  }
+
+  // Signup: posts straight to Kit once kitFormId is set.
+  const form = $("free");
+  const note = $("signup-note");
+  if (SITE.kitFormId) {
+    form.action = "https://app.kit.com/forms/" + SITE.kitFormId + "/subscriptions";
+  }
+  form.addEventListener("submit", (e) => {
+    const email = $("email");
+    note.className = "note";
+    if (!email.value || !email.checkValidity()) {
+      e.preventDefault();
+      note.textContent = "Enter an email address, like name@example.com.";
+      note.className = "note err";
+      email.focus();
+      return;
+    }
+    if (!SITE.kitFormId) {
+      e.preventDefault();
+      note.textContent = "Signup isn't connected yet. Add your Kit form ID in SITE.kitFormId.";
+      note.className = "note err";
+    }
+  });
+})();
+</script>
+</body>
+</html>
